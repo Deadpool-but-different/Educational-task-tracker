@@ -4,7 +4,7 @@
 ## Создание базы данных
 
 1. Запустить Apache и MySQL в XAMPP.
-2. Открыть phpMyAdmin по адресу http://localhost/phpmyadmin/.
+2. Открыть phpMyAdmin.
 3. Перейти во вкладку «Импорт».
 4. Выбрать файл sql/database.sql и нажать «Импорт» (или «Вперёд»).
 
